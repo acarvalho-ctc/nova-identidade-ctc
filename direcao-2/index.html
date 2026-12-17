@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brandbook CTC · Guia de Marca 2026</title>
+<meta name="claude:search" content="Brandbook da CTC na Direção 2, reescrita pelo Guia de Marca CTC 2026: uma só marca, uma só cor. Paleta Azul Noite, Lavanda, Azul Elétrico, Violeta e Névoa; Plus Jakarta Sans e Arial; elementos Órbita, Pulso, Faixa de luz e Símbolo; fotografia, componentes, layout e aplicações.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Guia de Marca CTC 2026: Azul Noite assina, Lavanda acompanha, Azul Elétrico destaca, Violeta e Névoa apoiam */
+:root{color-scheme:light;--noite:#0A0F2E;--lav:#E9EAFF;--ele:#1E5BFF;--vio:#7A5CFF;--nev:#F4F5F8;--n75:#474B62;--line:#E1E3F0;--lined:rgba(233,234,255,.16);--ff:'Plus Jakarta Sans'}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#fff;color:var(--noite);font:18px/1.55 Arial,Helvetica,sans-serif;overflow:hidden}
+a{color:inherit}
+img{display:block;max-width:100%}
+.band{padding:clamp(40px,6vw,96px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.dk{color:#fff;background:var(--noite)}
+.nv{background:var(--nev)}
+.wh{background:#fff}
+.lv{background:radial-gradient(circle at 92% 10%,rgba(122,92,255,.30),rgba(122,92,255,.08) 28%,transparent 52%),var(--lav)}
+.m{color:var(--noite)}.dk .m{color:var(--lav)}
+.t{font-family:var(--ff),Arial,sans-serif;font-size:clamp(34px,4.6vw,58px);line-height:1.06;letter-spacing:-.02em;margin:0 0 20px;text-wrap:balance}
+.t span,.t b{display:block}.t span{font-weight:500}.t b{font-weight:700;color:var(--ele)}.dk .t b{color:#fff}
+.lede{font-size:clamp(17px,1.5vw,20px);max-width:62ch;margin:0}
+.chap{font:700 13px/1 var(--ff),Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--noite);margin:0 0 18px;display:flex;align-items:center;gap:12px}
+.chap::before{content:"";width:28px;height:2.5px;background:linear-gradient(90deg,var(--lav),var(--vio));border-radius:2px}
+.dk .chap{color:#fff}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);align-items:center}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.fig svg{display:block;width:100%;height:auto;border-radius:12px}
+h3{font:600 20px/1.25 var(--ff),Arial,sans-serif;margin:0 0 6px}
+.cardd{border-top:1px solid var(--line);padding-top:16px}.dk .cardd{border-top-color:var(--lined)}
+.cardd p{margin:0;font-size:16px}
+.q{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}
+.dk .q{background:rgba(255,255,255,.06);border-color:var(--lined)}
+.q p{margin:0;font-size:15.5px}
+.q.e{background:var(--ele);border-color:var(--ele);color:#fff}
+.vals{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.vals span{font:600 14px/1 var(--ff),Arial,sans-serif;padding:10px 14px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid var(--lined)}
+.logos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.lg{border-radius:20px;aspect-ratio:4/3;display:grid;place-items:center;position:relative;overflow:hidden;border:1px solid var(--line)}
+.lg img{width:50%;position:relative;z-index:1}
+.lg .bgp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lg.ph::after{content:"";position:absolute;inset:0;background:rgba(10,15,46,.72)}
+.lgc{margin:8px 0 0;font-size:14px}
+.no{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 28px;font-size:15.5px}
+.no li{padding-left:24px;position:relative}.no li::before{content:"×";position:absolute;left:0;top:-1px;font-weight:700;color:var(--ele)}
+.ok li::before{content:"✓"}
+.spec-ty{font:500 clamp(110px,15vw,200px)/.9 var(--ff),Arial,sans-serif;letter-spacing:-.04em;margin:0}
+.wts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;border-top:1px solid var(--lined);padding-top:18px;margin-top:26px}
+.wts p{margin:0;font-size:clamp(38px,4.4vw,58px);line-height:1;font-family:var(--ff),Arial,sans-serif}
+.wts small{display:block;font-size:13px;color:var(--lav);margin-top:6px}
+.wts .ar{font-family:Arial,sans-serif}
+.hier>div{display:grid;grid-template-columns:100px minmax(0,1fr) 200px;gap:20px;border-top:1px solid var(--line);padding:12px 0;align-items:baseline}
+.hier dt{font:700 12px/1 var(--ff),Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.hier dd{margin:0}.hier small{font-size:13px;color:var(--n75)}
+.sws{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:28px}
+.sw{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.sw .c{height:120px;padding:14px;display:flex;align-items:flex-end;font:700 12px/1 var(--ff),Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.sw .tn{display:flex;height:22px}.sw .tn i{flex:1}
+.sw .d{padding:12px 14px;font-size:13px;line-height:1.45}.sw .d b{display:block;font:600 16px/1.3 var(--ff),Arial,sans-serif}
+.bar{display:flex;height:18px;border-radius:9px;overflow:hidden;margin-top:18px}
+.mini{border-radius:20px;padding:24px;min-height:220px;display:flex;flex-direction:column;gap:8px;border:1px solid var(--line)}
+.mini .lb{font:700 12px/1 var(--ff),Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+.mini .tt{font:500 26px/1.1 var(--ff),Arial,sans-serif}.mini .tt b{display:block;font-weight:700;color:var(--ele)}
+.mini.n{background:var(--noite);color:#fff;border-color:var(--noite)}.mini.n .tt b{color:#fff}.mini.n p{color:var(--lav)}
+.mini p{margin:0;font-size:14px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:999px;background:var(--ele);color:#fff;font:600 15px/1 var(--ff),Arial,sans-serif;text-decoration:none;border:1.5px solid var(--ele);align-self:flex-start}
+.btn.o{background:transparent;color:var(--noite)}.btn.ov{background:transparent;border-color:var(--vio);color:var(--noite)}
+.dk .btn.o,.dk .btn.ov,.mini.n .btn.o{color:#fff}
+.dg{border-radius:20px;aspect-ratio:4/3;border:1px solid var(--line)}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px;max-width:min(100%,calc(3*38vh + 32px))}
+.photos figure{margin:0}.photos img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:20px}
+.photos figcaption{font-size:14px;margin-top:8px}
+.rules{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 30px;font-size:16px}
+.rules li{padding-left:22px;position:relative}
+.rules li::before{content:"";position:absolute;left:0;top:.72em;width:12px;height:2.5px;border-radius:2px;background:var(--vio)}
+table.voz{width:100%;border-collapse:collapse;margin-top:24px;font-size:16px}
+.voz th{text-align:left;font:700 12px/1 var(--ff),Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:0 0 10px}
+.voz td{border-top:1px solid var(--line);padding:12px 20px 12px 0;vertical-align:top}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{font:600 14px/1 var(--ff),Arial,sans-serif;padding:10px 14px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+.prog{height:6px;border-radius:3px;background:var(--line);overflow:hidden}.prog i{display:block;height:100%;width:64%;background:var(--vio)}
+.num{font:500 72px/1 var(--ff),Arial,sans-serif;letter-spacing:-.03em;color:var(--ele)}
+.apps{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr) minmax(0,.8fr);gap:18px;margin-top:28px;align-items:start}
+.apps figure{margin:0}.apps .fig svg{max-height:46vh;width:auto;max-width:100%}.apps figcaption{font-size:14px;margin-top:8px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.el4 .fig svg{border:1px solid var(--lined)}
+.el4 h3{margin-top:14px}
+/* deck */
+.deck{display:flex;height:100vh;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.deck::-webkit-scrollbar{display:none}
+.deck>*{flex:0 0 100%;width:100%;height:100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column}
+.deck>*>.wrap{margin-block:auto;width:100%;padding-bottom:56px}
+header.dk .fig{max-width:min(100%,calc((100dvh - 150px)*16/9));margin:0 auto}
+.nvg{position:fixed;left:50%;transform:translateX(-50%);bottom:20px;z-index:19;display:flex;align-items:center;gap:4px;background:#14171c;color:#fff;border-radius:999px;padding:4px;box-shadow:0 8px 24px rgba(6,9,32,.3);font:600 13px/1 'Inter Tight',system-ui,sans-serif}
+.nv-b{width:40px;height:40px;border-radius:50%;border:0;background:transparent;color:#fff;cursor:pointer;display:grid;place-items:center;padding:0}
+.nv-b:hover{background:rgba(255,255,255,.14)}.nv-b:disabled{opacity:.35;cursor:default}
+.nv-b svg{width:20px;height:20px}.nv-b:focus-visible,.btn:focus-visible{outline:3px solid #9aa0a8;outline-offset:2px}
+.nv-n{min-width:52px;text-align:center;cursor:pointer;border:0;background:transparent;color:inherit;font:inherit;padding:0 10px;height:40px;border-radius:999px}
+.nv-n:hover{background:rgba(255,255,255,.14)}
+.cm{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);z-index:21;width:min(360px,calc(100vw - 32px));max-height:min(70vh,560px);overflow:auto;background:#fff;color:#14171c;border-radius:14px;box-shadow:0 18px 48px rgba(6,9,32,.38),0 0 0 1px rgba(6,9,32,.08);padding:8px;font:14px/1.35 'Inter Tight',system-ui,sans-serif}
+.cm[hidden]{display:none}
+.cm h3{font-size:12px;font-weight:600;color:#5d636e;margin:6px 10px;text-transform:uppercase;letter-spacing:.06em}
+.cm button{display:flex;gap:12px;width:100%;text-align:left;border:0;background:transparent;padding:9px 10px;border-radius:8px;cursor:pointer;font:inherit;color:inherit}
+.cm button:hover,.cm button:focus-visible{background:#f1f3f5;outline:none}
+.cm button[aria-current]{background:#14171c;color:#fff}
+.cm b{font-weight:600;min-width:22px;color:#8a909a}
+@media(max-width:980px){.g2,.g3{grid-template-columns:minmax(0,1fr)}.g4,.logos{grid-template-columns:repeat(2,minmax(0,1fr))}.sws{grid-template-columns:repeat(3,minmax(0,1fr))}.apps{grid-template-columns:minmax(0,1fr)}.hier>div{grid-template-columns:110px minmax(0,1fr)}.hier small{grid-column:2}}
+@media(max-width:640px){.g4,.logos,.no,.rules,.photos{grid-template-columns:minmax(0,1fr)}.sws{grid-template-columns:repeat(2,minmax(0,1fr))}.wts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+<header class="band dk" style="padding-top:clamp(20px,3vw,36px)">
+  <div class="wrap">
+    <div style="display:flex;justify-content:flex-end;margin-bottom:clamp(10px,2vw,20px)"><a class="m" href="../" style="font-size:15px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center">← Simulador de brandbook</a></div>
+    <div class="fig" id="f-capa"></div>
+  </div>
+</header>
+
+<section class="band nv" aria-labelledby="h-ap">
+  <div class="wrap g2">
+    <div>
+      <p class="chap">Apresentação</p>
+      <h2 class="t" id="h-ap"><span>Uma só marca,</span><b>uma só cor</b></h2>
+      <p class="lede">Esta direção segue o Guia de Marca CTC 2026. Todas as frentes de negócio usam as mesmas cores, os mesmos elementos e as mesmas aplicações. Não há cor por torre nem por produto.</p>
+    </div>
+    <div class="g3" style="grid-template-columns:minmax(0,1fr)">
+      <div class="cardd"><h3>Fica</h3><p>O logo oficial em Azul CTC, o lema "Habilitamos futuros" e o símbolo da CTC como moldura das fotos.</p></div>
+      <div class="cardd"><h3>Sai</h3><p>Cores por frente, simulador de cores e fontes, ponto final nos títulos e o mapa do Brasil em pontos.</p></div>
+      <div class="cardd"><h3>Entra</h3><p>Azul Noite, Lavanda e Névoa nos fundos, Azul Elétrico como destaque e quatro elementos de linha fina em Violeta.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band dk" aria-labelledby="h-mvv">
+  <div class="wrap g2" style="align-items:start">
+    <div>
+      <p class="chap">A marca CTC</p>
+      <h2 class="t" id="h-mvv"><span>Mais de três décadas</span><b>habilitando futuros</b></h2>
+      <p class="lede m">Um ecossistema de tecnologia com projetos de missão crítica e alto desempenho, para os setores público e privado.</p>
+    </div>
+    <div style="display:grid;gap:22px">
+      <div class="cardd"><h3>Missão</h3><p class="m">Somos um ecossistema de tecnologia global que oferece serviços, soluções inovadoras e inteligência de dados para os negócios no mercado.</p></div>
+      <div class="cardd"><h3>Visão</h3><p class="m">Habilitamos futuros. Tornamos o futuro acessível, possível e tangível para todos.</p></div>
+      <div class="cardd"><h3>Valores</h3><div class="vals"><span>Ética</span><span>Inovação</span><span>Foco em resultados</span><span>Crescimento por mérito</span><span>Paixão pelo que faz</span><span>Valorização das pessoas</span><span>Sentimento de dono</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band wh" aria-labelledby="h-logo">
+  <div class="wrap">
+    <p class="chap">Logotipo</p>
+    <h2 class="t" id="h-logo"><span>O logo não muda,</span><b>só a versão</b></h2>
+    <p class="lede">O Azul CTC (#004497) é exclusivo do logotipo oficial: não entra em fundos, textos nem elementos. Altura mínima do logo: 7% da largura da peça (cerca de 75 px num post de 1080 px e 15 mm numa folha A4).</p>
+    <div class="logos">
+      <div><div class="lg" style="background:#fff"><img src="logo-azul.png" alt="Logo CTC positivo"></div><p class="lgc">Positivo, sobre fundos claros</p></div>
+      <div><div class="lg" style="background:var(--noite);border-color:var(--noite)"><img src="logo-branco.png" alt="Logo CTC negativo"></div><p class="lgc">Negativo, sobre escuros e degradês</p></div>
+      <div><div class="lg ph"><img class="bgp" src="img-noc.jpg" alt=""><img src="logo-branco.png" alt="Logo CTC negativo sobre foto com máscara Azul Noite"></div><p class="lgc">Sobre foto, sempre com máscara Azul Noite ou Lavanda</p></div>
+      <div><div class="lg" style="background:var(--nev)"><img src="logo-azul.png" alt="Logo CTC monocromático" style="filter:brightness(0) saturate(100%) invert(6%) sepia(30%) saturate(3000%) hue-rotate(220deg)"></div><p class="lgc">Mono em Azul Noite: só brindes e impressão em uma cor</p></div>
+    </div>
+    <ul class="no">
+      <li>Não inclinar, distorcer, achatar ou esticar</li>
+      <li>Não alterar cores, proporção, posição ou tipografia</li>
+      <li>Não aplicar sobre fotos sem máscara de transparência</li>
+      <li>Não aplicar sobre outros elementos gráficos ou fundos coloridos</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band dk" aria-labelledby="h-ty">
+  <div class="wrap">
+    <p class="chap">Tipografia</p>
+    <div class="g2" style="align-items:end">
+      <p class="spec-ty" aria-hidden="true">Aa</p>
+      <div><h2 class="t" id="h-ty"><span>Plus Jakarta Sans</span><b>em toda a marca</b></h2><p class="lede m">Contemporânea e amigável: títulos, chamadas, números, rótulos e botões. A Arial fica nos textos corridos, legendas e tabelas, e é a reserva quando a Plus Jakarta não estiver instalada. Gratuita no Google Fonts.</p></div>
+    </div>
+    <div class="wts">
+      <div><p style="font-weight:400">Ag</p><small>Jakarta Regular 400</small></div>
+      <div><p style="font-weight:500">Ag</p><small>Jakarta Medium 500</small></div>
+      <div><p style="font-weight:700">Ag</p><small>Jakarta Bold 700</small></div>
+      <div><p class="ar">Ag</p><small>Arial Regular 400</small></div>
+      <div><p class="ar" style="font-weight:700">Ag</p><small>Arial Bold 700</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="band wh" aria-labelledby="h-hi">
+  <div class="wrap g2" style="align-items:start">
+    <div>
+      <p class="chap">Hierarquia</p>
+      <h2 class="t" id="h-hi"><span>Título em Medium</span><b>destaque na 2ª linha</b></h2>
+      <p class="lede">Título em Plus Jakarta Medium, Azul Noite. Destaque em Bold, Azul Elétrico, sempre na segunda linha. Títulos sem ponto final. Texto em Arial, Azul Noite, entrelinha 1,5. No escuro, título e destaque em branco (o destaque se diferencia pelo Bold) e texto de apoio em Lavanda.</p>
+    </div>
+    <dl class="hier" style="margin:0">
+      <div><dt>Display</dt><dd style="font:500 34px/1 var(--ff)">Habilitamos</dd><small>Jakarta Medium · 72 px</small></div>
+      <div><dt>Título 1</dt><dd style="font:500 32px/1.1 var(--ff)">Dados seguros</dd><small>Jakarta Medium · 48 px</small></div>
+      <div><dt>Título 2</dt><dd style="font:500 24px/1.1 var(--ff)">do início ao fim</dd><small>Jakarta Medium · 32 px</small></div>
+      <div><dt>Destaque</dt><dd style="font:700 24px/1.1 var(--ff);color:var(--ele)">em tempo real</dd><small>Jakarta Bold · tamanho do título</small></div>
+      <div><dt>Rótulo</dt><dd style="font:700 13px/1 var(--ff);letter-spacing:.1em">DADOS CTC</dd><small>Jakarta Bold · 13 px · caixa alta</small></div>
+      <div><dt>Texto</dt><dd>Monitoramento 24×7 em todo o território.</dd><small>Arial Regular · 18/28 px</small></div>
+      <div><dt>Legenda</dt><dd style="font-size:14px">Fonte: operação CTC, 2026</dd><small>Arial Regular · 14 px</small></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band nv" aria-labelledby="h-cor">
+  <div class="wrap">
+    <p class="chap">Paleta</p>
+    <h2 class="t" id="h-cor"><span>Azul Noite assina,</span><b>o Elétrico destaca</b></h2>
+    <p class="lede">Lavanda acompanha, Violeta e Névoa dão apoio. Cada cor tem tons de 75%, 50% e 25%.</p>
+    <div class="sws" id="sws"></div>
+    <div class="bar" aria-label="Proporção de uso: Azul Noite 30%, Lavanda 30%, Névoa ou branco 25%, Azul Elétrico 10%, Violeta 5%"><i style="flex:30;background:#0A0F2E"></i><i style="flex:30;background:#E9EAFF"></i><i style="flex:25;background:#fff"></i><i style="flex:10;background:#1E5BFF"></i><i style="flex:5;background:#7A5CFF"></i></div>
+    <p style="font-size:14px;margin:12px 0 0">Azul Noite 30% · Lavanda 30% · Névoa ou branco 25% · Azul Elétrico 10% (títulos, botões e cards) · Violeta 5% (elementos, ícones, linhas e botões vazados). Elétrico e Violeta nunca são fundo de tela. Violeta nunca em texto.</p>
+  </div>
+</section>
+
+<section class="band wh" aria-labelledby="h-ac">
+  <div class="wrap">
+    <p class="chap">Aplicação de cores</p>
+    <h2 class="t" id="h-ac"><span>Os fundos dominam,</span><b>o Elétrico destaca</b></h2>
+    <div class="g4" style="margin-top:28px">
+      <div class="mini n"><span class="lb">Noite</span><div class="tt">Título branco<b>destaque em Bold</b></div><p>Texto em Lavanda</p><span class="btn" style="margin-top:auto">Saiba mais</span></div>
+      <div class="mini" style="background:#fff"><span class="lb">Claro</span><div class="tt">Título Azul Noite<b>destaque Elétrico</b></div><p>Texto em Azul Noite</p><span class="btn" style="margin-top:auto">Saiba mais</span></div>
+      <div class="mini lv"><span class="lb">Lavanda</span><div class="tt">Título Azul Noite<b>destaque Elétrico</b></div><p>Texto em Azul Noite</p><span class="btn" style="margin-top:auto">Saiba mais</span></div>
+      <div class="mini" style="background:var(--nev)"><span class="lb">Névoa</span><div class="tt">Título Azul Noite<b>destaque Elétrico</b></div><p>Texto em Azul Noite</p><span class="btn" style="margin-top:auto">Saiba mais</span></div>
+    </div>
+    <p style="font-size:14px;margin-top:18px">Contraste WCAG: texto pede 4,5:1; títulos de 24 px ou mais, 3:1. Botão sempre em Azul Elétrico, preenchido ou vazado; o Violeta só aparece no botão vazado, como borda.</p>
+  </div>
+</section>
+
+<section class="band nv" aria-labelledby="h-dg">
+  <div class="wrap">
+    <p class="chap">Degradês</p>
+    <h2 class="t" id="h-dg"><span>Receitas fixas,</span><b>fáceis de reproduzir</b></h2>
+    <div class="g4" style="margin-top:28px">
+      <div><div class="dg lv"></div><div class="cardd" style="border:0;padding-top:12px"><h3>Lavanda</h3><p>Ponto de luz Violeta no canto oposto ao texto. Peças claras limpas, sem o Símbolo.</p></div></div>
+      <div><div class="dg" style="background:var(--noite)"></div><div class="cardd" style="border:0;padding-top:12px"><h3>Noturno</h3><p>Azul Noite liso, sem brilho. Capas, aberturas e eventos.</p></div></div>
+      <div><div class="dg" style="background:var(--nev)"></div><div class="cardd" style="border:0;padding-top:12px"><h3>Névoa</h3><p>Névoa lisa, sem ponto de luz. Peças claras com o Símbolo ao fundo.</p></div></div>
+      <div><div class="dg" style="background:linear-gradient(90deg,rgba(10,15,46,.95),rgba(10,15,46,0) 75%),url(img-noc.jpg) center/cover"></div><div class="cardd" style="border:0;padding-top:12px"><h3>Sobre imagem</h3><p>Transparência Azul Noite (lisa) ou Lavanda (com luz Violeta), de 95% a 0%, na lateral do texto.</p></div></div>
+    </div>
+    <p style="font-size:14px;margin-top:18px">Azul Elétrico e Azul CTC não entram nos degradês de fundo.</p>
+  </div>
+</section>
+
+<section class="band dk" aria-labelledby="h-con">
+  <div class="wrap">
+    <p class="chap">Conceito</p>
+    <h2 class="t" id="h-con"><span>Inteligência</span><b>em ação</b></h2>
+    <p class="lede m">Uma identidade discreta, feita de linhas finas e luz. Cada elemento tem um gesto: girar, sinalizar, iluminar ou emoldurar. Só um elemento principal por peça.</p>
+    <div class="g4 el4" style="margin-top:30px">
+      <div><div class="fig" id="f-e1"></div><h3>01 · Órbita</h3><p class="m" style="margin:0;font-size:15px">Gira em volta da ideia. Por cima da moldura de imagens circulares.</p></div>
+      <div><div class="fig" id="f-e2"></div><h3>02 · Pulso</h3><p class="m" style="margin:0;font-size:15px">Mostra o que está ligado. Sobre fotos de fundo.</p></div>
+      <div><div class="fig" id="f-e3"></div><h3>03 · Faixa de luz</h3><p class="m" style="margin:0;font-size:15px">Ilumina a página. Só em peças sem imagem e sem Órbita.</p></div>
+      <div><div class="fig" id="f-e4"></div><h3>04 · Símbolo</h3><p class="m" style="margin:0;font-size:15px">Emoldura a ideia. Capas, títulos e destaques, com a Órbita.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band wh" aria-labelledby="h-orb">
+  <div class="wrap g2">
+    <div class="fig" id="f-orb"></div>
+    <div>
+      <p class="chap">Órbita</p>
+      <h2 class="t" id="h-orb"><span>O arco do C</span><b>em linha fina</b></h2>
+      <ul class="rules" style="grid-template-columns:minmax(0,1fr)">
+        <li>Sempre por cima da moldura de imagens circulares: o arco cruza a borda da foto</li>
+        <li>Linha de 2,5 px em Violeta, com ponto de luz sempre na ponta de cima</li>
+        <li>Diâmetro 5% a 10% maior que a imagem; abertura de 75°, sempre à direita, em C</li>
+        <li>Nunca girada nem espelhada; nunca cruza texto</li>
+        <li>Uma por peça; não combina com Pulso nem Faixa de luz</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band dk" aria-labelledby="h-pul">
+  <div class="wrap g2">
+    <div>
+      <p class="chap">Pulso</p>
+      <h2 class="t" id="h-pul"><span>O anel do símbolo</span><b>emitindo sinal</b></h2>
+      <ul class="rules m" style="grid-template-columns:minmax(0,1fr)">
+        <li>Só sobre imagens que ocupam a página inteira como fundo</li>
+        <li>Até três anéis em Violeta (r, 2r, 3r) com opacidade decrescente</li>
+        <li>Centro no canto ou na borda, do lado aberto da foto, longe do texto</li>
+        <li>Regra do rosto: os anéis nunca cobrem rostos nem texto</li>
+        <li>Em vídeo, os anéis se expandem num ciclo de 2 s</li>
+      </ul>
+    </div>
+    <div class="fig" id="f-pul"></div>
+  </div>
+</section>
+
+<section class="band nv" aria-labelledby="h-fx">
+  <div class="wrap g2">
+    <div class="fig" id="f-fx"></div>
+    <div>
+      <p class="chap">Faixa de luz</p>
+      <h2 class="t" id="h-fx"><span>Um feixe de dados</span><b>atravessando a peça</b></h2>
+      <ul class="rules" style="grid-template-columns:minmax(0,1fr)">
+        <li>Sempre em Violeta: linha de 2,5 px, com ponta clara que se esvai</li>
+        <li>Só em peças sem imagem e sem Órbita</li>
+        <li>Exceção: peças de chamada com o Símbolo (encerramento, headers, inscrição)</li>
+        <li>Curta e horizontal, alinhada à margem do texto; nunca de ponta a ponta</li>
+        <li>Uma faixa por peça</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band dk" aria-labelledby="h-sim">
+  <div class="wrap">
+    <p class="chap">Símbolo e foto em círculo</p>
+    <h2 class="t" id="h-sim"><span>O símbolo ampliado</span><b>vira moldura</b></h2>
+    <p class="lede m">A foto ocupa o furo do anel (de metade a três quartos da altura da peça) e a Órbita gira em volta. O símbolo vai inteiro, numa cor só; com a foto à esquerda, ele é espelhado inteiro. Nunca girar.</p>
+    <div class="g3" style="margin-top:26px">
+      <figure style="margin:0"><div class="fig" id="f-s1"></div><p class="m" style="font-size:14px;margin:10px 0 0"><b>Noturno</b> · Azul Noite liso, símbolo branco a 6%, logo branco</p></figure>
+      <figure style="margin:0"><div class="fig" id="f-s2"></div><p class="m" style="font-size:14px;margin:10px 0 0"><b>Névoa</b> · Névoa lisa, símbolo Azul Noite a 5%, logo positivo</p></figure>
+      <figure style="margin:0"><div class="fig" id="f-s3"></div><p class="m" style="font-size:14px;margin:10px 0 0"><b>Lavanda</b> · sem o Símbolo, ponto de luz Violeta, foto com Órbita</p></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band wh" aria-labelledby="h-so">
+  <div class="wrap g2" style="align-items:start">
+    <div>
+      <p class="chap">Regras</p>
+      <h2 class="t" id="h-so"><span>Elementos</span><b>só acompanham</b></h2>
+      <div class="g3" style="margin-top:20px">
+        <div class="q"><p style="font:500 40px/1 var(--ff)">1</p><p>elemento principal por peça</p></div>
+        <div class="q"><p style="font:500 40px/1 var(--ff)">2,5 px</p><p>espessura da Órbita e da Faixa de luz</p></div>
+        <div class="q e"><p style="font:500 40px/1 var(--ff)">Teste</p><p>Aperte os olhos: deve sobrar o título e a imagem</p></div>
+      </div>
+    </div>
+    <div>
+      <h3>Faça</h3>
+      <ul class="no ok" style="grid-template-columns:minmax(0,1fr);margin-top:8px">
+        <li>Órbita sobre imagens circulares, aberta à direita, em C</li>
+        <li>Pulso no canto de fotos de fundo, sem cobrir rostos</li>
+        <li>Faixa de luz só em peças sem imagem</li>
+        <li>Símbolo + foto com Órbita: nas apresentações, só títulos, destaques e encerramento</li>
+      </ul>
+      <h3 style="margin-top:20px">Evite</h3>
+      <ul class="no" style="grid-template-columns:minmax(0,1fr);margin-top:8px">
+        <li>Clichês de IA: robôs, cérebros, circuitos, chips</li>
+        <li>Linhas cruzando texto ou rosto</li>
+        <li>Dois elementos principais na mesma peça</li>
+        <li>Violeta em textos, títulos ou como fundo dominante</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band dk" aria-labelledby="h-foto">
+  <div class="wrap">
+    <p class="chap">Fotografia</p>
+    <h2 class="t" id="h-foto"><span>Luz fria e natural,</span><b>um ponto de azul</b></h2>
+    <div class="photos">
+      <figure><img src="img-retrato-q.jpg" alt="Retrato de profissional"><figcaption class="m">Pessoas reais trabalhando</figcaption></figure>
+      <figure><img src="img-saude-q.jpg" alt="Profissional de saúde com tablet"><figcaption class="m">Tecnologia em close</figcaption></figure>
+      <figure><img src="img-squad-q.jpg" alt="Equipe trabalhando junta"><figcaption class="m">Sombras frias, luzes neutras</figcaption></figure>
+    </div>
+    <ul class="rules m">
+      <li>Sem filtros nem duotone; evitar tons quentes dominantes</li>
+      <li>Um ponto de Azul Elétrico na cena: tela, LED, roupa ou ambiente</li>
+      <li>Foto de fundo sempre com transparência Noite ou Lavanda, nunca Elétrico</li>
+      <li>Pessoa ou objeto no lado oposto ao texto; linhas nunca sobre o rosto</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band nv" aria-labelledby="h-ui">
+  <div class="wrap">
+    <p class="chap">Componentes</p>
+    <h2 class="t" id="h-ui"><span>Cards e botões</span><b>com o mesmo raio</b></h2>
+    <div class="g3" style="margin-top:24px;align-items:stretch">
+      <div class="q" style="display:grid;gap:12px;align-content:start">
+        <h3>Botões</h3>
+        <span class="btn">Agendar conversa</span><span class="btn o">Ver detalhes</span><span class="btn ov">Inscreva-se</span>
+        <p style="font-size:13px">Preenchido só em Azul Elétrico; Violeta só como borda do vazado. Nunca texto em Violeta.</p>
+      </div>
+      <div class="q" style="display:grid;gap:10px;align-content:start">
+        <h3>Quadros e bullets</h3>
+        <div style="display:flex;gap:8px"><div class="q" style="padding:12px 14px;flex:1"><small>Data</small><b style="display:block;font-family:var(--ff)">12 mar</b></div><div class="q e" style="padding:12px 14px;flex:1"><small>Vagas</small><b style="display:block;font-family:var(--ff)">Abertas</b></div></div>
+        <div class="q" style="padding:10px 14px;border-radius:12px;display:flex;gap:10px;align-items:center"><i style="width:8px;height:8px;border-radius:50%;background:var(--ele)"></i>Inteligência artificial aplicada</div>
+        <div class="q" style="padding:10px 14px;border-radius:12px;display:flex;gap:10px;align-items:center"><i style="width:8px;height:8px;border-radius:50%;background:var(--ele)"></i>Dados em tempo real</div>
+        <p style="font-size:13px">Raio 20 a 32 px, nunca canto reto. Sem degradê, sem sombra pesada.</p>
+      </div>
+      <div class="q" style="display:grid;gap:12px;align-content:start;background:var(--noite);color:#fff;border-color:var(--noite)">
+        <h3>Número e progresso</h3>
+        <p class="num" style="color:#fff">+30</p><p style="color:var(--lav);font-size:14px">anos em projetos de missão crítica</p>
+        <div style="display:flex;justify-content:space-between;font-size:14px"><span>Migração para a nuvem</span><b>64%</b></div><div class="prog" style="background:rgba(233,234,255,.16)"><i></i></div>
+        <p style="font-size:13px;color:var(--lav)">Barra de progresso em Violeta. Ícones em Violeta, borda de 1 px.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band wh" aria-labelledby="h-voz">
+  <div class="wrap g2" style="align-items:start">
+    <div>
+      <p class="chap">Tom de voz</p>
+      <h2 class="t" id="h-voz"><span>Próximo e claro,</span><b>como quem ensina</b></h2>
+      <div class="tags" style="margin-top:14px"><span>Amigável</span><span>Simples</span><span>Dinâmico</span><span>Informar</span></div>
+      <p class="lede" style="margin-top:18px">Somos amigáveis e educados. Queremos ser atuais, acessíveis, modernos e informativos, com autoridade. Não somos secos, conservadores nem soberbos.</p>
+    </div>
+    <table class="voz">
+      <thead><tr><th>A voz na prática</th></tr></thead>
+      <tbody>
+        <tr><td>Próxima, educada, ágil, objetiva e gentil, sem gírias</td></tr>
+        <tr><td>Fala em terceira pessoa; informal em circunstâncias normais</td></tr>
+        <tr><td>Usa expressões da área só quando estão no contexto</td></tr>
+        <tr><td>Responde a elogios com graça e a reclamações com preocupação</td></tr>
+        <tr><td>Clara e concisa, útil e humana, sem linguagem de máquina</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="band nv" aria-labelledby="h-lay">
+  <div class="wrap">
+    <p class="chap">Sistema de layout</p>
+    <h2 class="t" id="h-lay"><span>Quatro composições,</span><b>um elemento cada</b></h2>
+    <p class="lede">12 colunas, margem de 6%. Ordem: assinatura, rótulo, título, apoio, CTA. Ao menos 40% da peça livre de texto e imagem.</p>
+    <div class="g4" style="margin-top:24px">
+      <div><div class="fig" id="f-l1"></div><h3 style="margin-top:10px">Manifesto</h3><p style="margin:0;font-size:14px">Sem imagem: fundo Noite e Faixa de luz</p></div>
+      <div><div class="fig" id="f-l2"></div><h3 style="margin-top:10px">Foto circular + texto</h3><p style="margin:0;font-size:14px">Órbita na moldura</p></div>
+      <div><div class="fig" id="f-l3"></div><h3 style="margin-top:10px">Foto de fundo</h3><p style="margin:0;font-size:14px">Transparência na lateral do texto e Pulso</p></div>
+      <div><div class="fig" id="f-l4"></div><h3 style="margin-top:10px">Símbolo + foto</h3><p style="margin:0;font-size:14px">Foto no furo do símbolo, com Órbita</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band dk" aria-labelledby="h-apps">
+  <div class="wrap">
+    <p class="chap">Aplicações</p>
+    <h2 class="t" id="h-apps"><span>O sistema</span><b>em uso</b></h2>
+    <div class="apps">
+      <figure><div class="fig" id="f-a1"></div><figcaption class="m">Slide de conteúdo · imagem circular + Órbita</figcaption></figure>
+      <figure><div class="fig" id="f-a2"></div><figcaption class="m">Feed 1080 × 1440 · imagem circular + Órbita</figcaption></figure>
+      <figure><div class="fig" id="f-a3"></div><figcaption class="m">Story · foto de fundo + Pulso</figcaption></figure>
+    </div>
+    <div class="links">
+      <a class="btn o" href="anexo-institucional.html">Anexo 1: apresentação institucional</a>
+      <a class="btn o" href="anexo-aplicacoes.html">Anexo 2: aplicações da marca</a>
+    </div>
+  </div>
+</section>
+
+<section class="band dk" aria-labelledby="h-fim">
+  <div class="wrap"><div class="fig" id="f-fim"></div></div>
+</section>
+</div>
+<nav class="nvg" aria-label="Navegação dos slides"><button class="nv-b" id="prev" type="button" aria-label="Slide anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="nv-n" id="nvn" aria-live="polite" aria-haspopup="true" aria-expanded="false" title="Ver sumário">1 / 1</button><button class="nv-b" id="next" type="button" aria-label="Próximo slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button></nav>
+<script>
+{
+let uid=0;
+let orbOn=false;
+function sym(cx,cy,k,dark,acc,mir){
+  const R=1504.2*k,d=1063.6*k,w=753.2*k,r=559.4*k,rw=378.8*k;
+  const col=dark?'#FFFFFF':'#0A0F2E',op=dark?.06:.05,f=mir?` transform="translate(${2*cx} 0) scale(-1 1)"`:'';
+  return `<g opacity="${op}"${f}><path d="M${cx+d} ${cy-d}A${R} ${R} 0 1 0 ${cx+d} ${cy+d}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${col}" stroke-width="${rw}"/></g>`}
+function orbita(cx,cy,r,sw){const R=r*1.075,a=37.5*Math.PI/180,x=cx+R*Math.cos(a),y1=cy-R*Math.sin(a),y2=cy+R*Math.sin(a),k=++uid;sw=sw||Math.max(2.5,r*.011);
+  return `<filter id="og${k}" x="-2" y="-2" width="5" height="5"><feGaussianBlur stdDeviation="${sw*2.2}"/></filter><path d="M${x.toFixed(1)} ${y1.toFixed(1)}A${R} ${R} 0 1 0 ${x.toFixed(1)} ${y2.toFixed(1)}" fill="none" stroke="#7A5CFF" stroke-width="${sw}" stroke-linecap="round"/><circle cx="${x.toFixed(1)}" cy="${y1.toFixed(1)}" r="${sw*3.2}" fill="#7A5CFF" filter="url(#og${k})"/><circle cx="${x.toFixed(1)}" cy="${y1.toFixed(1)}" r="${sw*1.5}" fill="#FFFFFF"/>`}
+function pulso(cx,cy,r,sw){sw=sw||Math.max(2.5,r*.012);return [[1,.95],[2,.6],[3,.32]].map(([m,o])=>`<circle cx="${cx}" cy="${cy}" r="${r*m}" fill="none" stroke="#7A5CFF" stroke-opacity="${o}" stroke-width="${sw}"/>`).join('')+`<circle cx="${cx}" cy="${cy}" r="${sw*2.4}" fill="#7A5CFF"/>`}
+function faixa(x,y,len,dark,sw){const k=++uid;sw=sw||Math.max(2.5,len*.0045);
+  return `<linearGradient id="fx${k}" x1="${x}" y1="0" x2="${x+len}" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${dark?'#FFFFFF':'#E9EAFF'}"/><stop offset=".22" stop-color="#7A5CFF"/><stop offset="1" stop-color="#7A5CFF" stop-opacity="0"/></linearGradient><filter id="fb${k}" filterUnits="userSpaceOnUse" x="${x-40}" y="${y-40}" width="${len+80}" height="80"><feGaussianBlur stdDeviation="${sw*1.6}"/></filter><path d="M${x} ${y}H${x+len}" stroke="url(#fx${k})" stroke-width="${sw*3}" stroke-opacity=".55" filter="url(#fb${k})"/><path d="M${x} ${y}H${x+len}" stroke="url(#fx${k})" stroke-width="${sw}" stroke-linecap="round"/>`}
+function luzV(W,H,cx,cy,r){const k=++uid;return `<radialGradient id="lv${k}" cx="${cx}" cy="${cy}" r="${r}" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7A5CFF" stop-opacity=".38"/><stop offset=".5" stop-color="#7A5CFF" stop-opacity=".1"/><stop offset="1" stop-color="#7A5CFF" stop-opacity="0"/></radialGradient><rect width="${W}" height="${H}" fill="url(#lv${k})"/>`}
+function foco(cx,cy,r,acc,foto,dark,noorb){const k=++uid;if(!noorb)orbOn=true;foto=foto||'sq_noc.jpg';
+  return `<defs><clipPath id="c${k}"><circle cx="${cx}" cy="${cy}" r="${r}"/></clipPath></defs><image href="${foto}" x="${cx-r}" y="${cy-r}" width="${2*r}" height="${2*r}" preserveAspectRatio="xMidYMid slice" clip-path="url(#c${k})"/>`+(noorb?'':orbita(cx,cy,r))}
+function titulo(x,y,size,l1,l2,ink,acc){
+  const dk=ink==='#FFFFFF',c2=dk?'#FFFFFF':'#1E5BFF';
+  return `<text x="${x}" y="${y}" font-size="${size}" font-weight="500" fill="${ink}" style="letter-spacing:-0.02em">${l1}</text><text x="${x}" y="${y+size*1.06}" font-size="${size}" font-weight="700" fill="${c2}" style="letter-spacing:-0.02em">${l2}</text>`}
+function marcador(x,y,len,acc,dark=true){if(orbOn){orbOn=false;return ''}return faixa(x,y,Math.min(len,640),dark)}
+
+const FF="'Plus Jakarta Sans', Arial, sans-serif";
+const svg=(W,H,body,lab)=>(orbOn=false,`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${lab}" xmlns="http://www.w3.org/2000/svg" font-family="${FF}">${body}</svg>`);
+const R=(W,H,c)=>`<rect width="${W}" height="${H}" fill="${c}"/>`;
+const LG=(dark,x,y,h)=>`<image href="${dark?'logo-branco.png':'logo-azul.png'}" x="${x}" y="${y}" height="${h}" width="${h*2.31}"/>`;
+const T=(x,y,s,txt,fill,w=400,ff='Arial, sans-serif',extra='')=>`<text x="${x}" y="${y}" font-size="${s}" fill="${fill}" font-weight="${w}" font-family="${ff}" ${extra}>${txt}</text>`;
+const lab=(x,y,s,txt,fill)=>`<text x="${x}" y="${y}" font-size="${s}" font-weight="700" fill="${fill}" style="letter-spacing:.12em">${txt}</text>`;
+const btn=(x,y,w,h,txt,o)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" fill="${o?'none':'#1E5BFF'}" stroke="${o?'#7A5CFF':'#1E5BFF'}" stroke-width="${o?3:0}"/><text x="${x+w/2}" y="${y+h*.62}" font-size="${h*.36}" font-weight="600" fill="#FFFFFF" text-anchor="middle">${txt}</text>`;
+const veil=(W,H,col,k)=>`<linearGradient id="vl${k}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${col}" stop-opacity=".95"/><stop offset=".4" stop-color="${col}" stop-opacity=".88"/><stop offset=".75" stop-color="${col}" stop-opacity="0"/></linearGradient><rect width="${W}" height="${H}" fill="url(#vl${k})"/>`;
+const vveil=(W,H,col,k)=>`<linearGradient id="vv${k}" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="${col}" stop-opacity=".95"/><stop offset=".5" stop-color="${col}" stop-opacity=".75"/><stop offset=".85" stop-color="${col}" stop-opacity="0"/></linearGradient><rect width="${W}" height="${H}" fill="url(#vv${k})"/>`;
+const photo=(W,H,src,pos='xMidYMid')=>`<image href="${src}" width="${W}" height="${H}" preserveAspectRatio="${pos} slice"/>`;
+
+function capa(){const W=1920,H=1080;
+  return svg(W,H,R(W,H,'#0A0F2E')+sym(1422,540,1,true)+foco(1422,540,370,0,'sq_noc.jpg',true)+LG(1,128,96,96)
+   +lab(128,380,26,'GUIA DE MARCA · 2026','#E9EAFF')+titulo(128,520,150,'Brandbook','CTC','#FFFFFF')
+   +T(128,800,32,'Guia da identidade visual: logo, cores, tipografia,','#E9EAFF')+T(128,848,32,'elementos gráficos e aplicações da marca.','#E9EAFF'),'Capa do Brandbook CTC')}
+function tOrb(){const W=600,H=450;return svg(W,H,R(W,H,'#0A0F2E')+foco(300,225,140,0,'sq_noc.jpg',true),'Órbita')}
+function tPul(){const W=600,H=450,k=++uid;return svg(W,H,photo(W,H,'img-noc.jpg')+`<rect width="${W}" height="${H}" fill="#0A0F2E" opacity=".35"/>`+pulso(W-10,H-10,90,2.5),'Pulso')}
+function tFx(){const W=600,H=450;return svg(W,H,R(W,H,'#0A0F2E')+titulo(56,190,42,'Dados seguros','do início ao fim','#FFFFFF')+faixa(56,290,260,true,2.5),'Faixa de luz')}
+function tSym(){const W=600,H=450;return svg(W,H,R(W,H,'#0A0F2E')+sym(400,225,.33,true)+foco(400,225,122,0,'sq_squad.jpg',true),'Símbolo com foto e Órbita')}
+function bigOrb(){const W=1200,H=900;const cx=600,cy=450,r=300,Rr=r*1.075,a=37.5*Math.PI/180;
+  return svg(W,H,R(W,H,'#F4F5F8')+foco(cx,cy,r,0,'sq_squad.jpg',false)
+   +`<path d="M${cx+Rr+40} ${cy-Rr*Math.sin(a)}L${cx+Rr+120} ${cy-Rr*Math.sin(a)}M${cx+Rr+40} ${cy+Rr*Math.sin(a)}L${cx+Rr+120} ${cy+Rr*Math.sin(a)}" stroke="#474B62" stroke-width="1.5" stroke-dasharray="4 6"/>`
+   +T(cx+Rr+20,cy-6,24,'75°','#0A0F2E',700,FF)+T(cx+Rr+20,cy+26,18,'abertura','#474B62')
+   +T(60,840,20,'Ponto de luz sempre na ponta de cima · diâmetro 5% a 10% maior que a foto','#474B62'),'Construção da Órbita')}
+function bigPul(){const W=1600,H=1000,k=++uid;
+  return svg(W,H,photo(W,H,'img-noc.jpg','xMaxYMid')+veil(W,H,'#0A0F2E',k)+pulso(W,H,170,5)
+   +LG(1,80,72,70)+titulo(80,560,72,'Atendimento','em tempo real','#FFFFFF')+T(80,720,30,'Monitoramento 24×7 em todo o território.','#E9EAFF'),'Pulso sobre foto de fundo')}
+function bigFx(){const W=1600,H=1000;
+  return svg(W,H,R(W,H,'#0A0F2E')+LG(1,96,88,80)+lab(96,380,22,'MANIFESTO','#E9EAFF')+titulo(96,500,104,'Dados seguros','do início ao fim','#FFFFFF')
+   +faixa(96,700,560,true,3)+T(96,800,30,'Uma linha de luz alinhada à margem do texto.','#E9EAFF')+btn(96,850,300,76,'Fale com a CTC'),'Faixa de luz em peça sem imagem')}
+function fundo(kind){const W=1920,H=1080,dark=kind==='n',lav=kind==='l',ink=dark?'#FFFFFF':'#0A0F2E';
+  const bg=dark?R(W,H,'#0A0F2E'):lav?R(W,H,'#E9EAFF')+luzV(W,H,1700,120,900):R(W,H,'#F4F5F8');
+  const el=lav?foco(1400,540,360,0,'sq_squad.jpg',false):sym(1422,540,1,dark)+foco(1422,540,370,0,'sq_noc.jpg',dark);
+  return svg(W,H,bg+el+LG(dark,128,96,96)+titulo(128,500,150,'Habilitamos','futuros',ink),'Fundo '+kind)}
+function lay(k){const W=800,H=600,u=++uid;
+  if(k===1)return svg(W,H,R(W,H,'#0A0F2E')+LG(1,48,44,40)+titulo(48,290,56,'Inteligência','em ação','#FFFFFF')+faixa(48,400,260,true,2.5),'Manifesto');
+  if(k===2)return svg(W,H,R(W,H,'#FFFFFF')+foco(560,300,170,0,'sq_saude.jpg',false)+LG(0,48,44,40)+titulo(48,260,46,'Prontuário que','fala com você','#0A0F2E')+T(48,370,20,'Do primeiro atendimento à alta.','#0A0F2E')+btn(48,410,190,52,'Saiba mais'),'Foto circular e texto');
+  if(k===3)return svg(W,H,photo(W,H,'img-noc.jpg','xMaxYMid')+veil(W,H,'#0A0F2E',u)+pulso(W,H,90,2.5)+LG(1,48,44,40)+titulo(48,290,48,'Tecnologia que','entende pessoas','#FFFFFF'),'Foto de fundo');
+  return svg(W,H,R(W,H,'#F4F5F8')+sym(560,300,.46,false)+foco(560,300,170,0,'sq_noc.jpg',false)+LG(0,48,44,40)+titulo(48,280,50,'Habilitamos','futuros','#0A0F2E'),'Símbolo e foto')}
+function slide(){const W=1920,H=1080;
+  const it=['Histórico em tempo real','Integração com laboratórios','Dados protegidos'];
+  return svg(W,H,R(W,H,'#FFFFFF')+foco(1440,520,330,0,'sq_saude.jpg',false)+lab(128,200,24,'SOLUÇÃO · SAÚDE','#0A0F2E')+titulo(128,320,96,'Prontuário que','fala com você','#0A0F2E')
+   +T(128,520,30,'Uma plataforma para acompanhar cada paciente,','#0A0F2E')+T(128,565,30,'do primeiro atendimento à alta.','#0A0F2E')
+   +it.map((s,i)=>`<rect x="128" y="${630+i*96}" width="760" height="76" rx="20" fill="#F4F5F8" stroke="#E1E3F0"/><circle cx="168" cy="${668+i*96}" r="7" fill="#1E5BFF"/>`+T(196,679+i*96,28,s,'#0A0F2E',600,FF)).join('')
+   +LG(0,1640,960,52),'Slide de conteúdo')}
+function feed(){const W=1080,H=1440;
+  return svg(W,H,R(W,H,'#E9EAFF')+luzV(W,H,1000,80,700)+foco(540,560,300,0,'sq_saude.jpg',false)+LG(0,80,72,75)
+   +lab(80,1000,24,'ARTIGO','#0A0F2E')+titulo(80,1090,64,'Como a IA está mudando','o atendimento clínico','#0A0F2E')+T(80,1260,30,'Resumo do artigo em até duas linhas.','#0A0F2E'),'Post de feed')}
+function story(){const W=1080,H=1920,u=++uid;
+  return svg(W,H,photo(W,H,'img-noc.jpg','xMidYMid')+vveil(W,H,'#0A0F2E',u)+pulso(W,0,200,3)+LG(1,80,90,75)
+   +lab(80,1250,26,'EVENTO · SAÚDE DIGITAL','#E9EAFF')+titulo(80,1360,84,'Nome do evento','2026','#FFFFFF')+T(80,1560,34,'00 de mês · Local','#E9EAFF')+btn(80,1640,340,96,'Inscreva-se'),'Story')}
+function fim(){const W=1920,H=1080;
+  return svg(W,H,R(W,H,'#F4F5F8')+sym(1422,540,1,false)+foco(1422,540,370,0,'sq_noc.jpg',false,true)+LG(0,128,96,96)
+   +titulo(128,450,150,'Habilitamos','futuros','#0A0F2E')+faixa(128,700,420,false,3)+T(128,790,30,'nome@ctctech.com.br · ctctech.com.br','#0A0F2E')+btn(128,840,340,88,'Fale com a CTC'),'Encerramento')}
+const SW=[['Azul Noite','Principal','#0A0F2E','RGB 10 15 46 · C78 M67 Y0 K82',1],['Lavanda','Secundária','#E9EAFF','RGB 233 234 255 · C9 M8 Y0 K0',0],['Azul Elétrico','Destaque','#1E5BFF','RGB 30 91 255 · C88 M64 Y0 K0',1],['Violeta','Apoio','#7A5CFF','RGB 122 92 255 · C52 M64 Y0 K0',1],['Névoa','Apoio','#F4F5F8','RGB 244 245 248 · C2 M1 Y0 K3',0],['Azul CTC','Só no logo','#004497','RGB 0 68 151 · C100 M55 Y0 K41',1]];
+const $=id=>document.getElementById(id);
+function render(){
+  $('sws').innerHTML=SW.map(([n,r,h,v,d])=>`<div class="sw"><div class="c" style="background:${h};color:${d?'#fff':'#0A0F2E'}">${r}</div><div class="tn">${[.75,.5,.25].map(o=>`<i style="background:${h};opacity:${o}"></i>`).join('')}</div><div class="d"><b>${n}</b>${h}<br>${v}</div></div>`).join('');
+  const put={'f-capa':capa,'f-e1':tOrb,'f-e2':tPul,'f-e3':tFx,'f-e4':tSym,'f-orb':bigOrb,'f-pul':bigPul,'f-fx':bigFx,'f-s1':()=>fundo('n'),'f-s2':()=>fundo('v'),'f-s3':()=>fundo('l'),'f-l1':()=>lay(1),'f-l2':()=>lay(2),'f-l3':()=>lay(3),'f-l4':()=>lay(4),'f-a1':slide,'f-a2':feed,'f-a3':story,'f-fim':fim};
+  for(const k in put)$(k).innerHTML=put[k]();
+}
+render();
+const deck=$('deck'),slides=[...deck.children];
+const cur=()=>Math.round(deck.scrollLeft/Math.max(1,deck.clientWidth));
+function go(i){i=Math.max(0,Math.min(slides.length-1,i));deck.scrollTo({left:i*deck.clientWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+function upd(){const i=cur();$('nvn').textContent=(i+1)+' / '+slides.length;$('prev').disabled=i===0;$('next').disabled=i===slides.length-1}
+$('prev').addEventListener('click',()=>go(cur()-1));$('next').addEventListener('click',()=>go(cur()+1));
+let raf=0;deck.addEventListener('scroll',()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(upd)});
+addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();go(cur()+1)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(cur()-1)}else if(e.key==='Home'){go(0)}else if(e.key==='End'){go(slides.length-1)}});
+addEventListener('resize',()=>{deck.scrollLeft=cur()*deck.clientWidth;upd()});
+upd();
+const b=$('nvn');
+const name=(s,i)=>{const q=s.querySelector('.chap');let t=q?q.textContent.trim():'';return i===0?'Capa':i===slides.length-1?'Encerramento':t||'Slide '+(i+1)};
+const cm=document.createElement('div');cm.className='cm';cm.hidden=true;cm.setAttribute('role','menu');cm.innerHTML='<h3>Sumário</h3>'+slides.map((s,i)=>'<button type="button" role="menuitem" data-i="'+i+'"><b>'+String(i+1).padStart(2,'0')+'</b><span></span></button>').join('');
+cm.querySelectorAll('button').forEach((x,i)=>x.querySelector('span').textContent=name(slides[i],i));
+document.body.append(cm);
+const close=()=>{cm.hidden=true;b.setAttribute('aria-expanded','false')};
+b.addEventListener('click',e=>{e.stopPropagation();if(!cm.hidden)return close();const c=cur();cm.querySelectorAll('button').forEach((x,i)=>x.toggleAttribute('aria-current',i===c));cm.hidden=false;b.setAttribute('aria-expanded','true');const a=cm.querySelector('[aria-current]');if(a){a.scrollIntoView({block:'nearest'});a.focus()}});
+cm.addEventListener('click',e=>{const x=e.target.closest('button[data-i]');if(!x)return;go(+x.dataset.i);close();b.focus()});
+document.addEventListener('click',e=>{if(!cm.hidden&&!cm.contains(e.target))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!cm.hidden){close();b.focus()}},true);
+}
+</script>
+</body>
+</html>
